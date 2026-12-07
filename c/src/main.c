@@ -67,7 +67,7 @@ int main(int argc, char *argv[]) {
   } else if (argc == 2) {
     run_file(argv[1]);
   } else {
-    fprintf(stderr, "usage: clock [script]\n");
+    fprintf(stderr, "usage: clox [script]\n");
     exit(64);
   }
 
