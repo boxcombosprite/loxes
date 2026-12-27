@@ -76,7 +76,7 @@ class Scanner
   end
 
   def alpha?(c)
-    c =~ /[[:alpha:]]/ || c == '_'
+    c =~ /[[:alpha:]]|_/
   end
 
   def alphanum?(c)
@@ -114,8 +114,6 @@ class Scanner
 
   def identifier
     advance while alpha? peek
-
-    @source[@start...@current]
 
     text = @source[@start...@current]
     type = KEYWORDS.fetch text, :identifier
